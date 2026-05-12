@@ -1,0 +1,144 @@
+<errorentry>
+	<datetime>2026-05-05 12:31:43 (MSK)</datetime>
+	<errornum>1024</errornum>
+	<errortype>Пользовательское уведомление</errortype>
+	<errormsg>Ошибка при регистрации: Ошибка БД (выполнение запроса): Duplicate entry 'admin' for key 'login'</errormsg>
+	<scriptname>C:\Study\OSPanel\OSPanel\domains\Toor\lab4\register.php</scriptname>
+	<scriptlinenum>73</scriptlinenum>
+</errorentry>
+
+<errorentry>
+	<datetime>2026-05-05 12:32:36 (MSK)</datetime>
+	<errornum>512</errornum>
+	<errortype>Пользовательское предупреждение</errortype>
+	<errormsg>Проверка на робота провалена! Неверный код с картинки.</errormsg>
+	<scriptname>C:\Study\OSPanel\OSPanel\domains\Toor\lab4\register.php</scriptname>
+	<scriptlinenum>65</scriptlinenum>
+</errorentry>
+
+<errorentry>
+	<datetime>2026-05-05 12:34:55 (MSK)</datetime>
+	<errornum>512</errornum>
+	<errortype>Пользовательское предупреждение</errortype>
+	<errormsg>Проверка на робота провалена! Неверный код с картинки.</errormsg>
+	<scriptname>C:\Study\OSPanel\OSPanel\domains\Toor\lab4\register.php</scriptname>
+	<scriptlinenum>56</scriptlinenum>
+</errorentry>
+
+<errorentry>
+	<datetime>2026-05-05 12:57:39 (MSK)</datetime>
+	<errornum>512</errornum>
+	<errortype>Пользовательское предупреждение</errortype>
+	<errormsg>Проверка на робота провалена! Неверный код с картинки.</errormsg>
+	<scriptname>C:\Study\OSPanel\OSPanel\domains\Toor\lab4\register.php</scriptname>
+	<scriptlinenum>56</scriptlinenum>
+</errorentry>
+
+<errorentry>
+	<datetime>2026-05-05 12:57:53 (MSK)</datetime>
+	<errornum>1024</errornum>
+	<errortype>Пользовательское уведомление</errortype>
+	<errormsg>Ошибка при регистрации: Ошибка БД (выполнение запроса): Duplicate entry 'admin' for key 'login'</errormsg>
+	<scriptname>C:\Study\OSPanel\OSPanel\domains\Toor\lab4\register.php</scriptname>
+	<scriptlinenum>64</scriptlinenum>
+</errorentry>
+
+<errorentry>
+	<datetime>2026-05-05 13:05:47 (MSK)</datetime>
+	<errornum>256</errornum>
+	<errortype>Пользовательская ошибка</errortype>
+	<errormsg>КРИТИЧЕСКАЯ ОШИБКА БАЗЫ ДАННЫХ: Ошибка БД (выполнение запроса): Duplicate entry 'admin' for key 'login'</errormsg>
+	<scriptname>C:\Study\OSPanel\OSPanel\domains\Toor\lab4\register.php</scriptname>
+	<scriptlinenum>65</scriptlinenum>
+</errorentry>
+
+<errorentry>
+	<datetime>2026-05-05 13:05:54 (MSK)</datetime>
+	<errornum>512</errornum>
+	<errortype>Пользовательское предупреждение</errortype>
+	<errormsg>Проверка на робота провалена! Неверный код с картинки.</errormsg>
+	<scriptname>C:\Study\OSPanel\OSPanel\domains\Toor\lab4\register.php</scriptname>
+	<scriptlinenum>56</scriptlinenum>
+</errorentry>
+
+<errorentry>
+	<datetime>2026-05-05 13:06:41 (MSK)</datetime>
+	<errornum>512</errornum>
+	<errortype>Пользовательское предупреждение</errortype>
+	<errormsg>Проверка на робота провалена! Неверный код с картинки.</errormsg>
+	<scriptname>C:\Study\OSPanel\OSPanel\domains\Toor\lab4\register.php</scriptname>
+	<scriptlinenum>56</scriptlinenum>
+</errorentry>
+
+<errorentry>
+	<datetime>2026-05-05 13:40:26 (MSK)</datetime>
+	<errornum>512</errornum>
+	<errortype>Пользовательское предупреждение</errortype>
+	<errormsg>Проверка на робота провалена! Неверный код с картинки.</errormsg>
+	<scriptname>C:\Study\OSPanel\OSPanel\domains\Toor\lab4\register.php</scriptname>
+	<scriptlinenum>47</scriptlinenum>
+</errorentry>
+
+<errorentry>
+	<datetime>2026-05-05 13:45:08 (MSK)</datetime>
+	<errornum>512</errornum>
+	<errortype>Пользовательское предупреждение</errortype>
+	<errormsg>Проверка на робота провалена! Неверный код с картинки.</errormsg>
+	<scriptname>C:\Study\OSPanel\OSPanel\domains\Toor\lab4\register.php</scriptname>
+	<scriptlinenum>47</scriptlinenum>
+</errorentry>
+
+<errorentry>
+	<datetime>2026-05-05 13:45:24 (MSK)</datetime>
+	<errornum>256</errornum>
+	<errortype>Пользовательская ошибка</errortype>
+	<errormsg>КРИТИЧЕСКАЯ ОШИБКА БАЗЫ ДАННЫХ: Ошибка БД (выполнение запроса): Duplicate entry 'admin' for key 'login'</errormsg>
+	<scriptname>C:\Study\OSPanel\OSPanel\domains\Toor\lab4\register.php</scriptname>
+	<scriptlinenum>56</scriptlinenum>
+</errorentry>
+
+<errorentry>
+	<datetime>2026-05-11 20:25:31 (MSK)</datetime>
+	<errornum>256</errornum>
+	<errortype>Пользовательская ошибка</errortype>
+	<errormsg>КРИТИЧЕСКАЯ ОШИБКА БАЗЫ ДАННЫХ: Ошибка БД (выполнение запроса): Duplicate entry 'admin' for key 'login'</errormsg>
+	<scriptname>C:\Study\OSPanel\OSPanel\domains\Toor\lab4\register.php</scriptname>
+	<scriptlinenum>58</scriptlinenum>
+</errorentry>
+
+<errorentry>
+	<datetime>2026-05-12 10:13:32 (MSK)</datetime>
+	<errornum>256</errornum>
+	<errortype>Пользовательская ошибка</errortype>
+	<errormsg>КРИТИЧЕСКАЯ ОШИБКА БАЗЫ ДАННЫХ: Ошибка БД (выполнение запроса): Duplicate entry 'admin' for key 'login'</errormsg>
+	<scriptname>C:\Study\OSPanel\OSPanel\domains\Toor\lab4\register.php</scriptname>
+	<scriptlinenum>58</scriptlinenum>
+</errorentry>
+
+<errorentry>
+	<datetime>2026-05-12 10:16:28 (MSK)</datetime>
+	<errornum>256</errornum>
+	<errortype>Пользовательская ошибка</errortype>
+	<errormsg>КРИТИЧЕСКАЯ ОШИБКА БАЗЫ ДАННЫХ: Ошибка БД (подготовка запроса): Table 'tours.us' doesn't exist</errormsg>
+	<scriptname>C:\Study\OSPanel\OSPanel\domains\Toor\lab4\register.php</scriptname>
+	<scriptlinenum>58</scriptlinenum>
+</errorentry>
+
+<errorentry>
+	<datetime>2026-05-12 10:25:09 (MSK)</datetime>
+	<errornum>256</errornum>
+	<errortype>Пользовательская ошибка</errortype>
+	<errormsg>КРИТИЧЕСКАЯ ОШИБКА БАЗЫ ДАННЫХ: Ошибка БД (выполнение запроса): Duplicate entry 'admin' for key 'login'</errormsg>
+	<scriptname>C:\Study\OSPanel\OSPanel\domains\Toor\lab4\register.php</scriptname>
+	<scriptlinenum>58</scriptlinenum>
+</errorentry>
+
+<errorentry>
+	<datetime>2026-05-12 10:26:18 (MSK)</datetime>
+	<errornum>256</errornum>
+	<errortype>Пользовательская ошибка</errortype>
+	<errormsg>КРИТИЧЕСКАЯ ОШИБКА БАЗЫ ДАННЫХ: Ошибка БД (подготовка запроса): Table 'tours.us' doesn't exist</errormsg>
+	<scriptname>C:\Study\OSPanel\OSPanel\domains\Toor\lab4\register.php</scriptname>
+	<scriptlinenum>58</scriptlinenum>
+</errorentry>
+

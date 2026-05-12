@@ -29,5 +29,15 @@ if (!isset($_SESSION['cart'][$productId])) {
 
 $_SESSION['cart'][$productId]++;
 
-header("Location: cart.php");
+// Не перебрасываем в корзину. Возвращаем пользователя туда, откуда он пришел (в каталог)
+$redirectUrl = "products.php?added=1";
+if (isset($_SERVER['HTTP_REFERER']) && strpos($_SERVER['HTTP_REFERER'], 'products.php') !== false) {
+    $redirectUrl = $_SERVER['HTTP_REFERER'];
+    // Добавим/обновим параметр added=1 для вывода сообщения, если нужно
+    if (strpos($redirectUrl, 'added=1') === false) {
+        $redirectUrl .= (parse_url($redirectUrl, PHP_URL_QUERY) ? '&' : '?') . 'added=1';
+    }
+}
+
+header("Location: " . $redirectUrl);
 exit;

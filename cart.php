@@ -7,7 +7,19 @@ if (!isset($_SESSION['cart'])) {
 }
 
 $message = "";
+if (isset($_GET['message']) && $_GET['message'] === 'deleted') {
+    $message = "Тур удален из корзины.";
+}
 $error = "";
+
+if (isset($_GET['remove'])) {
+    $removeId = (int)$_GET['remove'];
+    if (isset($_SESSION['cart'][$removeId])) {
+        unset($_SESSION['cart'][$removeId]);
+        header("Location: cart.php?message=deleted");
+        exit;
+    }
+}
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['update_cart'])) {
     $qty = $_POST['qty'] ?? array();
@@ -117,13 +129,20 @@ require_once __DIR__ . "/includes/header.php";
         <form method="POST">
             <div class="table-wrap">
                 <table>
-                    <tr><th>Тур</th><th>Цена</th><th>Количество мест</th><th>Сумма</th></tr>
+                    <tr>
+                        <th>Тур</th>
+                        <th>Цена</th>
+                        <th>Количество мест</th>
+                        <th>Сумма</th>
+                        <th>Действие</th>
+                    </tr>
                     <?php foreach ($items as $item): ?>
                         <tr>
                             <td><?php echo htmlspecialchars($item['name']); ?></td>
                             <td><?php echo number_format($item['price'], 2, '.', ' '); ?> руб.</td>
                             <td><input style="width:90px" type="number" min="1" name="qty[<?php echo $item['id']; ?>]" value="<?php echo $item['qty']; ?>"></td>
                             <td><?php echo number_format($item['sum'], 2, '.', ' '); ?> руб.</td>
+                            <td><a href="cart.php?remove=<?php echo $item['id']; ?>" style="background-color: #e74c3c; color: white; padding: 6px 12px; text-decoration: none; border-radius: 4px; display: inline-block;">Удалить</a></td>
                         </tr>
                     <?php endforeach; ?>
                 </table>

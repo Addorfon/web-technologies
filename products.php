@@ -72,6 +72,11 @@ require_once __DIR__ . "/includes/header.php";
 
 <section class="card">
     <h1>Каталог туров</h1>
+    
+    <?php if (isset($_GET['added']) && $_GET['added'] == 1): ?>
+        <div class="notice success">Тур успешно добавлен в корзину!</div>
+    <?php endif; ?>
+
     <form method="GET" class="grid">
         <div class="form-row">
             <label for="q">Поиск</label>
